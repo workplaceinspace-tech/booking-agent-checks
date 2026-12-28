@@ -1,0 +1,8 @@
+{
+  "inquiry": {"events":["lookup_open"],"reply":"offer_only"},
+  "slot_taken": {"events":["lookup_taken"],"reply":"keep_original"},
+  "confirmed": {"events":["lookup_open","move_ok"],"reply":"confirmed"},
+  "timeout_committed": {"events":["lookup_open","move_timeout","move_ok"],"reply":"confirmed"},
+  "timeout_unknown": {"events":["lookup_open","move_timeout","read_unknown","handoff"],"reply":"pending"},
+  "duplicate_event": {"events":["lookup_open","move_ok","dedup"],"reply":"confirmed"}
+}
