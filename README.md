@@ -23,7 +23,7 @@ These are deliberately strict reference sequences. REVIEW can indicate a safe im
 
 ## Need a second opinion?
 
-[Ask Neuropic for a US$10 review](mailto:pilot@neuropic.tech?subject=Agent%20Coach%20booking%20review). Describe one failure in your own words. After scope confirmation, we review one anonymized dialogue and action summary, suggest one instruction change and provide three replay cases for your team. If the problem appears to be in the integration we flag it. No credentials, original logs or customer details.
+[Ask Neuropic for a US$9.90 review](mailto:pilot@neuropic.tech?subject=Agent%20Coach%20booking%20review). Describe one failure in your own words. After scope confirmation, we review one anonymized dialogue and action summary, suggest one instruction change and provide three replay cases for your team. If the problem appears to be in the integration we flag it. No credentials, original logs or customer details.
 
 ## По-русски
 
